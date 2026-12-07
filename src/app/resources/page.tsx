@@ -7,16 +7,16 @@ import { TeachingsBrowser } from "@/components/TeachingsBrowser";
 import { teachings, teachingThemes } from "@/data/teachings";
 
 export const metadata: Metadata = {
-  title: "Teachings",
+  title: "Free Resources",
   description:
-    "Teachings from Apostle Daniel Ogidi on apostolic leadership, doctrine, leadership development, discipleship and missions.",
+    "Free resources from Apostle Daniel Ogidi: teachings, playlists and messages on apostolic leadership, doctrine, leadership development, discipleship and missions.",
 };
 
-export default function TeachingsPage() {
+export default function ResourcesPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Teachings"
+        eyebrow="Free Resources"
         title={
           <>
             Teaching rooted in <Highlight>doctrine</Highlight>
