@@ -117,7 +117,7 @@ export default function AboutPage() {
             <StaggerItem className="pt-4">
               <div className="flex flex-wrap gap-3">
                 <Button href="/invite">Send Invite</Button>
-                <Button href="/teachings" variant="outline">
+                <Button href="/resources" variant="outline">
                   Explore his teachings
                 </Button>
               </div>

@@ -4,9 +4,13 @@ const nextConfig: NextConfig = {
   /* config options here */
   // The Flyers page was merged into Itinerary.
   async redirects() {
-    return [{ source: "/flyers", destination: "/itinerary", permanent: true }];
+    return [
+      { source: "/flyers", destination: "/itinerary", permanent: true },
+      // The Teachings page was renamed Free Resources.
+      { source: "/teachings", destination: "/resources", permanent: true },
+    ];
   },
-  // Playlist thumbnails on the Teachings page come from YouTube.
+  // Playlist thumbnails on the Free Resources page come from YouTube.
   images: {
     remotePatterns: [{ protocol: "https", hostname: "i.ytimg.com", pathname: "/vi/**" }],
   },

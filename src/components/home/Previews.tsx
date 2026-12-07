@@ -46,8 +46,8 @@ export function TeachingsPreview() {
   return (
     <section className="container-x py-24 sm:py-32">
       <SectionHeading
-        eyebrow="Teachings"
-        action={<Button href="/teachings" variant="outline">All teachings</Button>}
+        eyebrow="Free Resources"
+        action={<Button href="/resources" variant="outline">All resources</Button>}
       >
         Doctrine that builds <Highlight>leaders</Highlight>
       </SectionHeading>

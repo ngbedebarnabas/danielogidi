@@ -11,10 +11,10 @@ npm run build && npm start
 
 | Route | What it is |
 | --- | --- |
-| `/` | Hero, stats, intro, themes ticker, ministry areas, the seminary, itinerary / teachings previews, photo gallery, invite CTA |
+| `/` | Hero, stats, intro, themes ticker, ministry areas, the seminary, itinerary / free resources previews, photo gallery, invite CTA |
 | `/about` | Full bio, role cards, animated timeline, Remnant Christian Network Theological Seminary (Adullam) |
 | `/itinerary` | Upcoming / past engagements, each with its flyer or invitation (tap to enlarge) and "Add to Google Calendar". `/flyers` redirects here |
-| `/teachings` | Themes + filterable teaching library |
+| `/resources` | Free Resources: themes + filterable teaching library. `/teachings` redirects here |
 | `/partnership` | Give online (Flutterwave) and bank-transfer details |
 | `/invite` | Event invitation form: ministry background and size, event dates, topic, burden, audience size and types (multi-select), sessions, session times, optional flyer upload |
 | `/contact` | General contact form |
