@@ -133,7 +133,7 @@ export function Navbar() {
                   <Link
                     href={l.href}
                     onClick={() => setOpen(false)}
-                    className={`block py-2 font-display text-4xl font-extrabold tracking-tight sm:text-5xl ${
+                    className={`block py-3 font-display text-2xl font-bold tracking-tight sm:text-3xl ${
                       pathname === l.href ? "text-gold-ink" : "text-fg"
                     }`}
                   >
