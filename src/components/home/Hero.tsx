@@ -23,7 +23,7 @@ export function Hero() {
     <section ref={ref} className="mb-16 px-2 sm:mb-28 sm:px-3">
       <div data-theme="dark" className="relative isolate text-fg flex min-h-[100svh] flex-col overflow-hidden rounded-b-[2.25rem] bg-ink sm:rounded-b-[4rem] lg:rounded-b-[5rem]">
         {/* Photo (hero 3) with parallax */}
-        <motion.div style={{ y: imageY }} className="absolute inset-x-0 -top-[4%] -z-20 h-[72%] [mask-image:linear-gradient(to_bottom,black_55%,transparent)] lg:left-auto lg:-bottom-[6%] lg:h-auto lg:w-[72%] lg:[mask-image:linear-gradient(to_right,transparent,black_38%)]">
+        <motion.div style={{ y: imageY }} className="absolute inset-x-0 top-20 -z-20 h-[72%] [mask-image:linear-gradient(to_bottom,transparent,black_4%,black_55%,transparent)] lg:top-[-4%] lg:left-auto lg:-bottom-[6%] lg:h-auto lg:w-[72%] lg:[mask-image:linear-gradient(to_right,transparent,black_38%)]">
           <Image
             src="/images/hero-portrait.jpg"
             alt="Apostle Daniel Ogidi seated in front of his library, smiling"
