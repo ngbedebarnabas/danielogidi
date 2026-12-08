@@ -143,8 +143,8 @@ export default function AboutPage() {
             <Reveal x={-24} y={0} className="grid grid-cols-2 gap-4">
               <div className="relative aspect-[3/4] overflow-hidden rounded-3xl">
                 <Image
-                  src="/images/about-regalia.jpg"
-                  alt="Apostle Daniel Ogidi in purple academic regalia"
+                  src="/images/about-adullam-graduates.jpg"
+                  alt="Adullam graduates in purple academic regalia with gold tassels at a graduation ceremony"
                   fill
                   sizes="(min-width: 1024px) 20vw, 45vw"
                   className="object-cover object-top"
@@ -152,11 +152,11 @@ export default function AboutPage() {
               </div>
               <div className="relative mt-10 aspect-[3/4] overflow-hidden rounded-3xl">
                 <Image
-                  src="/images/about-seminary.jpg"
-                  alt="Apostle Daniel Ogidi in academic regalia at a seminary event"
+                  src="/images/about-adullam-regalia.jpg"
+                  alt="Apostle Daniel Ogidi in purple academic regalia"
                   fill
                   sizes="(min-width: 1024px) 20vw, 45vw"
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               </div>
             </Reveal>
