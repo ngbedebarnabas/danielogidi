@@ -74,7 +74,7 @@ export function Hero() {
             >
               <Button href="/invite">Send Invite</Button>
               <Button href="/about" variant="glass">
-                Read his story
+                About Apostle Dan
               </Button>
             </motion.div>
           </div>
