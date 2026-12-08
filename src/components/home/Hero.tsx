@@ -42,23 +42,12 @@ export function Hero() {
           <Burst className="pointer-events-none absolute top-28 right-6 hidden size-16 animate-spin-slow text-gold sm:block lg:top-36 lg:right-10 lg:size-20" />
 
           <div className="max-w-3xl lg:max-w-[52rem]">
-            <motion.p
-              custom={0}
-              variants={rise}
-              initial="hidden"
-              animate="show"
-              className="inline-flex items-center gap-2 rounded-full border border-fg/25 bg-fg/10 px-4 py-1.5 text-[0.7rem] font-bold tracking-[0.18em] uppercase backdrop-blur-md"
-            >
-              <Star4 className="size-3 text-gold" />
-              International Director · Remnant Christian Network
-            </motion.p>
-
             <motion.h1
               custom={1}
               variants={rise}
               initial="hidden"
               animate="show"
-              className="mt-6 font-display text-[clamp(1.9rem,4vw,4rem)] leading-[1.03] font-extrabold tracking-tight"
+              className="font-display text-[clamp(1.9rem,4vw,4rem)] leading-[1.03] font-extrabold tracking-tight"
             >
               Equipping Leaders.
               <br />
